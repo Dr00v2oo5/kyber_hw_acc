@@ -1,0 +1,16 @@
+
+# Compiled simulation binaries
+sim/
+*.vvp
+*.vcd
+
+# Paper / documentation drafts (kept local only)
+docs/
+
+# Microsoft Word temporary lock files
+~$*.doc
+~$*.docx
+
+# Python cache
+__pycache__/
+*.pyc
